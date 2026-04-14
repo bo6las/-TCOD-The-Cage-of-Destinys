@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cq628i0tfk60m"]
+
+[ext_resource type="PackedScene" uid="uid://cm3mg62ta5hhx" path="res://objects/main_menu.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://wac1gc6vhgdg" path="res://objects/node_2d.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://c3eysilmg0vw3" path="res://Dialog_box.tscn" id="3_h2yge"]
+
+[node name="Node2D" type="Node2D" unique_id=1723723875]
+
+[node name="MainMenu" parent="." unique_id=1405530241 instance=ExtResource("1_0xm2m")]
+
+[node name="Node2D" parent="MainMenu" unique_id=576760754 instance=ExtResource("1_ig7tw")]
+
+[node name="Dialogbox" parent="." unique_id=578355977 instance=ExtResource("3_h2yge")]

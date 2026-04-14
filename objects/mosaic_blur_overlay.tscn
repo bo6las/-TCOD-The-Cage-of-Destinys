@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://gix24601cxxw"]
+
+[ext_resource type="Script" uid="uid://c8rxn03ybtds6" path="res://objects/mosaic_blur_overlay.gd" id="1"]
+[ext_resource type="Shader" uid="uid://ddkknukd0s35c" path="res://shaders/mosaic_blur.gdshader" id="2"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1"]
+shader = ExtResource("2")
+shader_parameter/pixel_size = 6.0
+shader_parameter/strength = 1.0
+
+[node name="MosaicBlurOverlay" type="CanvasLayer" unique_id=1463521195]
+script = ExtResource("1")
+pixel_size = 10.0
+strength = 20.0
+toggle_key = 81
+
+[node name="MosaicRect" type="ColorRect" parent="." unique_id=601547587]
+material = SubResource("ShaderMaterial_1")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+color = Color(0.84313726, 0.80784315, 0.8235294, 1)

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cq628i0tfk60m"]
+
+[ext_resource type="PackedScene" uid="uid://cm3mg62ta5hhx" path="res://objects/main_menu.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://wac1gc6vhgdg" path="res://objects/node_2d.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://cpwqfl211e22v" path="res://npc.tscn" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://c3eysilmg0vw3" path="res://Dialog_box.tscn" id="3_h2yge"]
+
+[node name="Node2D" type="Node2D" unique_id=1723723875]
+
+[node name="MainMenu" parent="." unique_id=1405530241 instance=ExtResource("1_0xm2m")]
+toggle_key = 81
+
+[node name="Dialogbox" parent="." unique_id=578355977 instance=ExtResource("3_h2yge")]
+
+[node name="Node2D" parent="." unique_id=576760754 instance=ExtResource("1_ig7tw")]
+position = Vector2(-235, -87)
+
+[node name="NPC" parent="." unique_id=654928 instance=ExtResource("3_1bvp3")]
+position = Vector2(107.000015, -148)
+scale = Vector2(4.247022, 4.5727043)

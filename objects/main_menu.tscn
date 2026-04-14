@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://cm3mg62ta5hhx"]
+
+[ext_resource type="Script" uid="uid://bnhlxatn7dl30" path="res://objects/main_menu.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://dtov7omm8ouvt" path="res://Sprites/haro-menu.png" id="2_c784n"]
+[ext_resource type="Texture2D" uid="uid://blviugqq1e0jk" path="res://Sprites/menu-main.png" id="2_j4vu4"]
+[ext_resource type="Texture2D" uid="uid://ctf5rkhub4jxp" path="res://Sprites/Border.png" id="4_3fb3l"]
+[ext_resource type="PackedScene" uid="uid://gix24601cxxw" path="res://objects/mosaic_blur_overlay.tscn" id="5_kxicu"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j4vu4"]
+atlas = ExtResource("2_c784n")
+region = Rect2(0, 0, 280, 625)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3fb3l"]
+atlas = ExtResource("2_c784n")
+region = Rect2(280, 0, 280, 625)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxicu"]
+atlas = ExtResource("2_c784n")
+region = Rect2(560, 0, 280, 625)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tboss"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j4vu4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3fb3l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kxicu")
+}],
+"loop": true,
+"name": &"default",
+"speed": 2.0
+}]
+
+[node name="MainMenu" type="Node2D" unique_id=1405530241]
+script = ExtResource("1")
+toggle_key = 81
+
+[node name="UIRoot" type="CanvasLayer" parent="." unique_id=365447308]
+layer = 2
+
+[node name="Background" type="ColorRect" parent="UIRoot" unique_id=1289935121]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -14.0
+offset_top = -11.0
+offset_right = -14.0
+offset_bottom = -11.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
+[node name="Frame" type="TextureRect" parent="UIRoot" unique_id=674139276]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -607.0
+offset_top = 141.0
+offset_right = -277.0
+offset_bottom = 506.0
+grow_horizontal = 0
+texture = ExtResource("2_j4vu4")
+stretch_mode = 1
+
+[node name="Menu" type="VBoxContainer" parent="UIRoot/Frame" unique_id=170723244]
+modulate = Color(0, 0, 0, 1)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 101.0
+offset_top = 140.0
+offset_right = -108.0
+offset_bottom = -144.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Equipment" type="Label" parent="UIRoot/Frame/Menu" unique_id=964444701]
+layout_mode = 2
+text = "Снаряжение"
+
+[node name="Settings" type="Label" parent="UIRoot/Frame/Menu" unique_id=274738840]
+layout_mode = 2
+text = "Настройки"
+
+[node name="MainMenu" type="Label" parent="UIRoot/Frame/Menu" unique_id=900161083]
+layout_mode = 2
+text = "Главное меню"
+
+[node name="Haro" type="AnimatedSprite2D" parent="UIRoot" unique_id=1859487858]
+top_level = true
+position = Vector2(208, 376)
+scale = Vector2(1.1321429, 1.108)
+sprite_frames = SubResource("SpriteFrames_tboss")
+frame_progress = 0.12869895
+
+[node name="Border" type="Sprite2D" parent="UIRoot" unique_id=59300002]
+z_index = -1
+position = Vector2(259.00003, 327)
+scale = Vector2(1.3483765, 1.3842784)
+texture = ExtResource("4_3fb3l")
+
+[node name="MosaicBlurOverlay" parent="." unique_id=1463521195 instance=ExtResource("5_kxicu")]

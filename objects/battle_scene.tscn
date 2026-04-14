@@ -1,0 +1,123 @@
+[gd_scene format=3 uid="uid://bdvllewcuh46i"]
+
+[ext_resource type="Script" uid="uid://dv8ely3fpmv5s" path="res://battle_scene.gd" id="1"]
+
+[node name="BattleScene" type="Node2D" unique_id=1117949140]
+scale = Vector2(0.98879397, 1.015462)
+script = ExtResource("1")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1001386300]
+offset_right = 640.0
+offset_bottom = 360.0
+color = Color(0, 0, 0, 1)
+
+[node name="Grid" type="ColorRect" parent="." unique_id=408800372]
+offset_left = 100.0
+offset_top = 20.0
+offset_right = 540.0
+offset_bottom = 260.0
+color = Color(0.05, 0.05, 0.1, 1)
+
+[node name="PartyRoot" type="Node2D" parent="." unique_id=2057338343]
+position = Vector2(140, 80)
+
+[node name="Kris" type="Sprite2D" parent="PartyRoot" unique_id=23755925]
+
+[node name="Susie" type="Sprite2D" parent="PartyRoot" unique_id=808677642]
+position = Vector2(0, 60)
+
+[node name="Ralsei" type="Sprite2D" parent="PartyRoot" unique_id=1786866611]
+position = Vector2(0, 120)
+
+[node name="EnemiesRoot" type="Node2D" parent="." unique_id=1755073090]
+position = Vector2(460, 80)
+
+[node name="EnemyTop" type="Sprite2D" parent="EnemiesRoot" unique_id=2052634753]
+
+[node name="EnemyBottom" type="Sprite2D" parent="EnemiesRoot" unique_id=101305394]
+position = Vector2(0, 80)
+
+[node name="UIRoot" type="Control" parent="." unique_id=627752981]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -100.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(1.2063098, 1)
+
+[node name="BottomPanel" type="ColorRect" parent="UIRoot" unique_id=88335877]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0, 0, 0, 1)
+
+[node name="Commands" type="HBoxContainer" parent="UIRoot" unique_id=577554117]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 20.0
+
+[node name="Fight" type="Label" parent="UIRoot/Commands" unique_id=390356681]
+layout_mode = 2
+text = "FIGHT"
+
+[node name="Act" type="Label" parent="UIRoot/Commands" unique_id=1117030902]
+layout_mode = 2
+text = "ACT"
+
+[node name="Item" type="Label" parent="UIRoot/Commands" unique_id=1053834155]
+layout_mode = 2
+text = "ITEM"
+
+[node name="Spare" type="Label" parent="UIRoot/Commands" unique_id=632153807]
+layout_mode = 2
+text = "SPARE"
+
+[node name="PartyStatus" type="VBoxContainer" parent="UIRoot" unique_id=207865467]
+layout_mode = 0
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -260.0
+offset_top = 10.0
+offset_right = -20.0
+
+[node name="KrisStatus" type="HBoxContainer" parent="UIRoot/PartyStatus" unique_id=1744967888]
+layout_mode = 2
+
+[node name="KrisName" type="Label" parent="UIRoot/PartyStatus/KrisStatus" unique_id=758517155]
+layout_mode = 2
+text = "KRIS"
+
+[node name="KrisHP" type="Label" parent="UIRoot/PartyStatus/KrisStatus" unique_id=1628075845]
+layout_mode = 2
+text = "90 / 90"
+
+[node name="SusieStatus" type="HBoxContainer" parent="UIRoot/PartyStatus" unique_id=46815849]
+layout_mode = 2
+
+[node name="SusieName" type="Label" parent="UIRoot/PartyStatus/SusieStatus" unique_id=1436953853]
+layout_mode = 2
+text = "SUSIE"
+
+[node name="SusieHP" type="Label" parent="UIRoot/PartyStatus/SusieStatus" unique_id=2104107821]
+layout_mode = 2
+text = "110 / 110"
+
+[node name="RalseiStatus" type="HBoxContainer" parent="UIRoot/PartyStatus" unique_id=1122908807]
+layout_mode = 2
+
+[node name="RalseiName" type="Label" parent="UIRoot/PartyStatus/RalseiStatus" unique_id=580721868]
+layout_mode = 2
+text = "RALSEI"
+
+[node name="RalseiHP" type="Label" parent="UIRoot/PartyStatus/RalseiStatus" unique_id=641246294]
+layout_mode = 2
+text = "70 / 70"
+
+[node name="MessageLabel" type="Label" parent="UIRoot" unique_id=433385455]
+layout_mode = 0
+offset_left = 40.0
+offset_top = 60.0
+text = "..."
